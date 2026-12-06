@@ -1,0 +1,39 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "name": "Abhishek",
+      "section": "A",
+      "marks": 92,
+      "grade": "O"
+    },
+    {
+      "id": "2",
+      "name": "Rahul",
+      "section": "B",
+      "marks": 85,
+      "grade": "A+"
+    },
+    {
+      "id": "3",
+      "name": "Amit",
+      "section": "A",
+      "marks": 78,
+      "grade": "A"
+    },
+    {
+      "id": "4",
+      "name": "Priya",
+      "section": "C",
+      "marks": 95,
+      "grade": "O"
+    },
+    {
+      "id": "5",
+      "name": "Neha",
+      "section": "B",
+      "marks": 68,
+      "grade": "B+"
+    }
+  ]
+}
