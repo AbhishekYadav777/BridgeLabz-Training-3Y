@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Dashboard</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f1f5f9;
+            text-align: center;
+            padding: 30px;
+        }
+
+        main {
+            max-width: 650px;
+            background: white;
+            margin: auto;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        .employee {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px;
+            margin: 10px;
+            background: #e2e8f0;
+            border-radius: 8px;
+        }
+
+        .active {
+            color: green;
+            font-weight: bold;
+        }
+
+        .inactive {
+            color: red;
+            font-weight: bold;
+        }
+
+        button {
+            padding: 8px 15px;
+            cursor: pointer;
+        }
+
+        #message {
+            color: red;
+        }
+    </style>
+</head>
+
+<body>
+
+<main>
+    <h1>Employee Status Dashboard</h1>
+
+    <section id="employees">
+        Loading employees...
+    </section>
+
+    <p id="message"></p>
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,35 @@
+
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Rahul Sharma",
+      "email": "rahul@gmail.com",
+      "password": "rahul12345"
+    },
+    {
+      "id": "2",
+      "name": "Amit Verma",
+      "email": "amit@gmail.com",
+      "password": "amit12345"
+    },
+    {
+      "id": "3",
+      "name": "Priya Singh",
+      "email": "priya@gmail.com",
+      "password": "priya12345"
+    },
+    {
+      "id": "4",
+      "name": "Neha Gupta",
+      "email": "neha@gmail.com",
+      "password": "neha12345"
+    },
+    {
+      "id": "5",
+      "name": "Rohit Kumar",
+      "email": "rohit@gmail.com",
+      "password": "rohit12345"
+    }
+  ]
+}

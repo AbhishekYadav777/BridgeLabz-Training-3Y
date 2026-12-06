@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Product Search</title>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f1f5f9;
+            text-align: center;
+            padding: 30px;
+        }
+
+        main {
+            max-width: 750px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+        }
+
+        input {
+            width: 80%;
+            padding: 12px;
+            margin: 15px;
+        }
+
+        .product {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            background: #e2e8f0;
+            padding: 15px;
+            margin: 12px;
+            border-radius: 8px;
+            text-align: left;
+        }
+
+        img {
+            width: 120px;
+            border-radius: 8px;
+        }
+
+        #loading {
+            color: blue;
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+
+<main>
+    <h1>Live Product Search</h1>
+
+    <input type="text" id="search"
+           placeholder="Search products...">
+
+    <p id="loading">Loading products...</p>
+
+    <section id="results">
+        <p>Start typing to search products.</p>
+    </section>
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
