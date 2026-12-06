@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Subscription Panel</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f1f5f9;
+            text-align: center;
+            padding: 30px;
+        }
+        main {
+            max-width: 600px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+        }
+        .topic {
+            background: #e2e8f0;
+            padding: 12px;
+            margin: 10px;
+            border-radius: 5px;
+        }
+        button {
+            padding: 8px 12px;
+            margin: 5px;
+            cursor: pointer;
+        }
+        #message {
+            color: green;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<main>
+    <h1>Event Subscription Panel</h1>
+
+    <h3>Subscription Topics</h3>
+
+    <section id="topics">
+        <div class="topic">
+            <span>Technology Updates</span>
+            <button class="subscribe">Subscribe</button>
+            <button class="unsubscribe">Unsubscribe</button>
+        </div>
+
+        <div class="topic">
+            <span>Cybersecurity News</span>
+            <button class="subscribe">Subscribe</button>
+            <button class="unsubscribe">Unsubscribe</button>
+        </div>
+
+        <div class="topic">
+            <span>AI Updates</span>
+            <button class="subscribe">Subscribe</button>
+            <button class="unsubscribe">Unsubscribe</button>
+        </div>
+
+        <div class="topic">
+            <span>Programming News</span>
+            <button class="subscribe">Subscribe</button>
+            <button class="unsubscribe">Unsubscribe</button>
+        </div>
+
+        <div class="topic">
+            <span>Job Notifications</span>
+            <button class="subscribe">Subscribe</button>
+            <button class="unsubscribe">Unsubscribe</button>
+        </div>
+    </section>
+
+    <h3>Add New Topic</h3>
+
+    <input type="text" id="newTopic"
+           placeholder="Enter topic name">
+
+    <button id="addTopic">Add Topic</button>
+
+    <p id="message"></p>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

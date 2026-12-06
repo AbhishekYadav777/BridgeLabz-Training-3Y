@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Highlight</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f1f5f9;
+            text-align: center;
+        }
+        .products {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+        .product {
+            background: white;
+            padding: 20px;
+            width: 180px;
+            border: 2px solid #ddd;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+        .highlight {
+            background: #bbf7d0;
+            border-color: green;
+        }
+        .selected {
+            color: red;
+            font-size: 22px;
+        }
+        .discount {
+            color: #dc2626;
+            font-weight: bold;
+        }
+        .details {
+            display: none;
+            font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Our Products</h1>
+
+<main class="products">
+
+    <article class="product" data-discount="true" data-stock="yes">
+        <h3>Laptop</h3>
+        <p>₹50,000</p>
+        <p class="discount">20% OFF</p>
+        <p class="details">8GB RAM, 512GB SSD</p>
+        <span class="favorite">♡ Favorite</span>
+    </article>
+
+    <article class="product" data-discount="false" data-stock="yes">
+        <h3>Mobile</h3>
+        <p>₹15,000</p>
+        <p class="details">5G Smartphone</p>
+        <span class="favorite">♡ Favorite</span>
+    </article>
+
+    <article class="product" data-discount="true" data-stock="no">
+        <h3>Headphones</h3>
+        <p>₹2,000</p>
+        <p class="discount">10% OFF</p>
+        <p class="details">Wireless Headphones</p>
+        <span class="favorite">♡ Favorite</span>
+    </article>
+
+    <article class="product" data-discount="false" data-stock="yes">
+        <h3>Keyboard</h3>
+        <p>₹1,500</p>
+        <p class="details">Mechanical Keyboard</p>
+        <span class="favorite">♡ Favorite</span>
+    </article>
+
+    <article class="product" data-discount="true" data-stock="yes">
+        <h3>Mouse</h3>
+        <p>₹800</p>
+        <p class="discount">15% OFF</p>
+        <p class="details">Wireless Mouse</p>
+        <span class="favorite">♡ Favorite</span>
+    </article>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

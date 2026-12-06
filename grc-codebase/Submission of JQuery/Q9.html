@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi jQuery Widgets</title>
+
+    <!-- Version 1 -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f1f5f9;
+            text-align: center;
+            padding: 25px;
+        }
+        .widget {
+            display: inline-block;
+            background: white;
+            padding: 25px;
+            margin: 10px;
+            width: 180px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+        .active {
+            background: #bbf7d0;
+            border-color: green;
+        }
+        #carousel {
+            background: #dbeafe;
+            padding: 25px;
+            margin: 20px auto;
+            max-width: 400px;
+        }
+        #modal {
+            display: none;
+            background: white;
+            padding: 30px;
+            border: 2px solid black;
+            position: fixed;
+            top: 30%;
+            left: 30%;
+            width: 35%;
+            z-index: 10;
+        }
+        .tooltip {
+            display: none;
+            color: blue;
+        }
+        button {
+            padding: 10px;
+            margin: 8px;
+        }
+    </style>
+</head>
+<body>
+
+<main>
+    <h1>Multi-jQuery Dashboard</h1>
+
+    <section id="carousel">
+        <h2 id="slide">Slide 1</h2>
+    </section>
+
+    <section>
+        <h2>Dashboard Widgets</h2>
+
+        <div class="widget">Sales Dashboard</div>
+        <div class="widget">User Dashboard</div>
+        <div class="widget">Analytics Dashboard</div>
+        <div class="widget">Security Dashboard</div>
+        <div class="widget">Reports Dashboard</div>
+    </section>
+
+    <button id="notify">Show Notification</button>
+
+    <div id="modal">
+        <h2>Notification</h2>
+        <p>You have a new notification!</p>
+        <button id="close">Close</button>
+    </div>
+
+    <h3 class="tip">Hover Here for Tooltip</h3>
+    <p class="tooltip">This is a helpful tooltip message.</p>
+
+</main>
+
+<!-- Version 2 -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>

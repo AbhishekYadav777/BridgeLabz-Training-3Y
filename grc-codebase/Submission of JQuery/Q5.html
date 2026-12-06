@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team Directory</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f1f5f9;
+            padding: 20px;
+        }
+        .team {
+            max-width: 650px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+        }
+        .department {
+            padding: 15px;
+            margin: 12px;
+            border: 1px solid #ccc;
+        }
+        .employee {
+            padding: 10px;
+            margin: 8px;
+            background: #e2e8f0;
+            cursor: pointer;
+        }
+        .highlight {
+            background: #86efac;
+        }
+        .contact {
+            display: none;
+            color: blue;
+        }
+        button {
+            padding: 10px;
+            margin: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<main class="team">
+
+<h1>Team Members Directory</h1>
+
+<button id="random">Random Employee</button>
+<button id="collapse">Collapse/Expand Team</button>
+
+<div class="teamContent">
+
+    <section class="department">
+        <h2 class="departmentTitle">Development Department</h2>
+
+        <div class="employee manager">Rahul - Manager</div>
+
+        <div class="employee">
+            Amit - Developer
+            <p class="contact">Email: amit@example.com</p>
+        </div>
+
+        <div class="employee">
+            Ravi - Developer
+            <p class="contact">Email: ravi@example.com</p>
+        </div>
+    </section>
+
+    <section class="department">
+        <h2 class="departmentTitle">Testing Department</h2>
+
+        <div class="employee manager">Priya - Manager</div>
+
+        <div class="employee">
+            Neha - Tester
+            <p class="contact">Email: neha@example.com</p>
+        </div>
+
+        <div class="employee">
+            Aman - Tester
+            <p class="contact">Email: aman@example.com</p>
+        </div>
+    </section>
+
+</div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

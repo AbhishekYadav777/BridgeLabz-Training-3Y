@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome Page</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background: #eef2ff;
+            padding: 30px;
+        }
+        .container {
+            background: white;
+            max-width: 650px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 12px;
+        }
+        button {
+            padding: 10px 15px;
+            margin: 8px;
+            background: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        li { margin: 8px; }
+    </style>
+</head>
+<body>
+<main class="container">
+    <h1>Welcome to Our Website!</h1>
+
+    <h2 id="greeting">Welcome Visitor</h2>
+    <p id="welcomeMessage">We are happy to have you here!</p>
+
+    <button id="changeGreeting">Change Greeting</button>
+    <button id="toggleMessage">Hide/Show Message</button>
+    <button id="greetingAlert">Click Greeting</button>
+
+    <h3>Our Features</h3>
+    <ul>
+        <li>Easy Learning</li>
+        <li>Quality Content</li>
+        <li>Expert Guidance</li>
+        <li>Free Resources</li>
+        <li>24/7 Support</li>
+    </ul>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Courses</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f1f5f9;
+            text-align: center;
+            padding: 25px;
+        }
+        main {
+            max-width: 650px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+        }
+        input {
+            padding: 12px;
+            width: 65%;
+        }
+        .course {
+            background: #e2e8f0;
+            padding: 15px;
+            margin: 10px;
+            border-radius: 6px;
+            text-align: left;
+        }
+        .matched {
+            background: yellow;
+            font-weight: bold;
+        }
+        button {
+            padding: 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<main>
+    <h1>Search Courses</h1>
+
+    <input type="text" id="search"
+           placeholder="Search your course...">
+
+    <button id="clear">Clear Search</button>
+
+    <h3 id="count">Total Courses: 5</h3>
+
+    <section id="courseList">
+
+        <article class="course">
+            <h3>HTML and CSS</h3>
+            <p>Learn website structure and styling.</p>
+        </article>
+
+        <article class="course">
+            <h3>JavaScript</h3>
+            <p>Learn programming for web development.</p>
+        </article>
+
+        <article class="course">
+            <h3>Python Programming</h3>
+            <p>Learn Python from basic to advanced.</p>
+        </article>
+
+        <article class="course">
+            <h3>React JS</h3>
+            <p>Learn frontend development using React.</p>
+        </article>
+
+        <article class="course">
+            <h3>Cybersecurity</h3>
+            <p>Learn ethical hacking and network security.</p>
+        </article>
+
+    </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

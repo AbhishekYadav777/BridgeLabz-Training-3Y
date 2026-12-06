@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Blog Posts</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f1f5f9;
+            text-align: center;
+            padding: 25px;
+        }
+        main {
+            max-width: 700px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+        }
+        .post {
+            background: #e2e8f0;
+            padding: 15px;
+            margin: 12px;
+            border-radius: 8px;
+        }
+        .tag {
+            background: #2563eb;
+            color: white;
+            padding: 5px 10px;
+            margin: 5px;
+            border-radius: 5px;
+        }
+        .highlight {
+            background: #fde68a;
+        }
+        button {
+            padding: 10px;
+            margin: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<main>
+    <h1>My Blog Dashboard</h1>
+
+    <button id="add">Add New Post</button>
+    <button id="featured">Prepend Featured Post</button>
+    <button id="remove">Remove Last Post</button>
+    <button id="tag">Add Tag</button>
+    <button id="highlight">Highlight Keywords</button>
+
+    <section id="posts">
+
+        <article class="post">
+            <h2>Web Development</h2>
+            <p>Learn HTML, CSS and JavaScript.</p>
+        </article>
+
+        <article class="post">
+            <h2>Cybersecurity</h2>
+            <p>Learn ethical hacking and network security.</p>
+        </article>
+
+        <article class="post">
+            <h2>Artificial Intelligence</h2>
+            <p>Explore machine learning and AI.</p>
+        </article>
+
+        <article class="post">
+            <h2>Python Programming</h2>
+            <p>Learn Python programming basics.</p>
+        </article>
+
+        <article class="post">
+            <h2>Cloud Computing</h2>
+            <p>Understand cloud technology.</p>
+        </article>
+
+    </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f1f5f9;
+            text-align: center;
+            padding: 30px;
+        }
+        main {
+            background: white;
+            max-width: 450px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 10px;
+        }
+        input {
+            display: block;
+            width: 90%;
+            padding: 12px;
+            margin: 15px auto;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        button {
+            padding: 12px 25px;
+            background: #2563eb;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        #message {
+            font-weight: bold;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<main>
+
+    <h1>Registration Form</h1>
+
+    <form id="registerForm">
+
+        <input type="text"
+               id="name"
+               placeholder="Enter Your Name">
+
+        <input type="email"
+               id="email"
+               placeholder="Enter Your Email">
+
+        <input type="password"
+               id="password"
+               placeholder="Enter Password">
+
+        <input type="password"
+               id="confirmPassword"
+               placeholder="Confirm Password">
+
+        <input type="tel"
+               id="phone"
+               placeholder="Enter Phone Number">
+
+        <button type="submit">Register</button>
+
+    </form>
+
+    <p id="message"></p>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

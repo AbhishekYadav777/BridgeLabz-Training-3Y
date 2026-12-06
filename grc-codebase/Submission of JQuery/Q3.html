@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive FAQ</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f8fafc;
+            padding: 25px;
+        }
+        main {
+            max-width: 650px;
+            margin: auto;
+        }
+        .faq {
+            background: white;
+            padding: 15px;
+            margin: 12px 0;
+            border-radius: 8px;
+        }
+        .question {
+            cursor: pointer;
+        }
+        .answer {
+            display: none;
+            padding: 10px;
+        }
+        input {
+            padding: 8px;
+            width: 80%;
+        }
+    </style>
+</head>
+<body>
+
+<main>
+    <h1>Frequently Asked Questions</h1>
+
+    <section class="faq">
+        <h3 class="question">1. What is HTML?</h3>
+        <div class="answer">
+            <p>HTML is used to create web pages.</p>
+            <input type="text" placeholder="Write your answer">
+        </div>
+    </section>
+
+    <section class="faq">
+        <h3 class="question">2. What is CSS?</h3>
+        <div class="answer">
+            <p>CSS is used to style web pages.</p>
+            <input type="text" placeholder="Write your answer">
+        </div>
+    </section>
+
+    <section class="faq">
+        <h3 class="question">3. What is JavaScript?</h3>
+        <div class="answer">
+            <p>JavaScript adds interactivity to websites.</p>
+            <input type="text" placeholder="Write your answer">
+        </div>
+    </section>
+
+    <section class="faq">
+        <h3 class="question">4. What is jQuery?</h3>
+        <div class="answer">
+            <p>jQuery is a JavaScript library.</p>
+            <input type="text" placeholder="Write your answer">
+        </div>
+    </section>
+
+    <section class="faq">
+        <h3 class="question">5. What is React?</h3>
+        <div class="answer">
+            <p>React is a JavaScript library for building user interfaces.</p>
+            <input type="text" placeholder="Write your answer">
+        </div>
+    </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
